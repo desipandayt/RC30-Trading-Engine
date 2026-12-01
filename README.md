@@ -135,3 +135,10 @@ A passing test suite verifies the covered software behaviours only. It does not 
 ## Risk notice
 
 Options trading involves substantial risk, including rapid loss of capital. Paper results may differ from live execution because of liquidity, spreads, slippage, latency, partial fills, exchange/broker conditions and rejected or delayed orders. This software is not a guarantee of returns. The operator is responsible for configuration, supervision and all trading decisions.
+
+
+## Source availability and rights
+
+This repository is currently distributed on a **source-available, all-rights-reserved** basis. The source is provided for inspection only. Unless the copyright owner gives separate written permission, you may not copy, modify, publish, distribute, sublicense, or use this software commercially or operationally. No open-source licence is granted.
+
+This is not an OSI-approved open-source release. A public repository makes its contents visible; it does not by itself grant permission to reuse them. The owner may change these terms by adding an explicit licence in a future release.

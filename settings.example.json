@@ -1,0 +1,7 @@
+{
+  "capital": 60000,
+  "product": "D",
+  "daily_max_loss_pct": 0.30,
+  "daily_tp_pct": 0.15,
+  "stop_loss_pct": 0.10
+}

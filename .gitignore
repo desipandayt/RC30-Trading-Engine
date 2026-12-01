@@ -1,0 +1,49 @@
+# Local credentials and configuration
+config.json
+settings.json
+.env
+.env.*
+!.env.example
+*token*.json
+tokens.json
+credentials.json
+secrets.json
+
+# Trading runtime data and logs
+*.log
+logs/
+audit/
+audit_*/
+learning/
+learning_*/
+market_data/
+market-data/
+backfill/
+outcomes/
+outcome_*/
+news_state*
+*_trades.csv
+*_orders.csv
+*_positions.csv
+*_events.jsonl
+*.jsonl
+
+# Python-generated files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local virtual environments
+.venv/
+venv/
+env/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

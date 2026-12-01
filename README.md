@@ -137,8 +137,12 @@ A passing test suite verifies the covered software behaviours only. It does not 
 Options trading involves substantial risk, including rapid loss of capital. Paper results may differ from live execution because of liquidity, spreads, slippage, latency, partial fills, exchange/broker conditions and rejected or delayed orders. This software is not a guarantee of returns. The operator is responsible for configuration, supervision and all trading decisions.
 
 
-## Source availability and rights
+## Licence and permitted use
 
-This repository is currently distributed on a **source-available, all-rights-reserved** basis. The source is provided for inspection only. Unless the copyright owner gives separate written permission, you may not copy, modify, publish, distribute, sublicense, or use this software commercially or operationally. No open-source licence is granted.
+RC30 is licensed under the **PolyForm Noncommercial License 1.0.0**. See the [LICENSE](LICENSE) file and the [official licence text](https://polyformproject.org/licenses/noncommercial/1.0.0).
 
-This is not an OSI-approved open-source release. A public repository makes its contents visible; it does not by itself grant permission to reuse them. The owner may change these terms by adding an explicit licence in a future release.
+The licence permits qualifying non-commercial use, modification and redistribution, subject to its terms. Commercial use is not permitted under this licence. Anyone wishing to use RC30 commercially must obtain a separate written commercial licence from the copyright owner before doing so.
+
+**Important:** PolyForm Noncommercial is a source-available, non-commercial licence; it is not an OSI-approved open-source licence. The licence's definitions and permitted-purpose provisions control. In particular, it expressly addresses personal research, experimentation, testing, hobby use and specified non-commercial organizations. Do not assume that every activity involving a business, income, sponsorship, paid service or trading account is automatically permitted or prohibited without applying the actual licence terms.
+
+The copyright owner may separately offer commercial permissions under a written agreement. No commercial rights are granted merely by viewing, downloading, forking or starring this repository.
